@@ -12,6 +12,7 @@
   --color-charcoal: #0c0806;
   --color-abyss: #0e1626;
   --color-ink: #1f1b1a;
+  --color-ink-muted: #6f6259;
 
   --font-classical: 'Cinzel Decorative', 'Marcellus', serif;
   --font-body: 'Cormorant Garamond', Georgia, serif;
@@ -481,3 +482,63 @@ body {
 .next-archive-title{font-size:.72rem;font-weight:700}
 .next-archive-description{font-size:.62rem;color:var(--color-ink-muted)}
 @media(max-width:950px){.nav-actions{width:100%;justify-content:flex-start}.next-archive-link{max-width:100%}}
+
+
+/* --------------------------------------------------------------------------
+   Sellos de procedencia B.D.D. — integración de marcas de agua
+   -------------------------------------------------------------------------- */
+.cover-card .image-wrapper,
+.track-media,
+.header-unified-wrap,
+.footer-burning-banner {
+  position: relative;
+}
+
+.cover-card .image-wrapper::after,
+.track-media::after,
+.header-unified-wrap::after,
+.footer-burning-banner::after {
+  content: "✦ B.D.D. · ARCHIVE 1.9";
+  position: absolute;
+  right: 0.55rem;
+  bottom: 0.55rem;
+  z-index: 3;
+  display: inline-block;
+  max-width: calc(100% - 1.1rem);
+  padding: 0.28rem 0.48rem;
+  border: 1px solid rgba(154, 120, 62, 0.78);
+  background: rgba(246, 239, 230, 0.94);
+  color: #704a32;
+  box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.22);
+  font-family: var(--font-classical);
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.055rem;
+  line-height: 1.25;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* Registro más oscuro para las imágenes del segundo acto y la pira final. */
+.cover-card:last-child .image-wrapper::after,
+.tracks-scrapbook--abyss .track-media::after,
+.footer-burning-banner::after {
+  border-color: rgba(166, 28, 49, 0.9);
+  background: rgba(14, 22, 38, 0.94);
+  color: #e2c58c;
+}
+
+/* Mantener el sello discreto y legible en pantallas pequeñas. */
+@media (max-width: 600px) {
+  .cover-card .image-wrapper::after,
+  .track-media::after,
+  .header-unified-wrap::after,
+  .footer-burning-banner::after {
+    right: 0.35rem;
+    bottom: 0.35rem;
+    padding: 0.22rem 0.35rem;
+    font-size: 0.48rem;
+    letter-spacing: 0.035rem;
+  }
+}
