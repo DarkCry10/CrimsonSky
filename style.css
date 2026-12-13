@@ -115,11 +115,11 @@ body {
 }
 
 .shrine-pillar--left {
-  background-image: url('assets/images/crimson_sky_side_fire_border_iz.png');
+  background-image: url('assets/images/crimson_sky_side_fire_border_iz.webp');
 }
 
 .shrine-pillar--right {
-  background-image: url('assets/images/crimson_sky_side_fire_border_de.png');
+  background-image: url('assets/images/crimson_sky_side_fire_border_de.webp');
 }
 
 .shrine-content {
