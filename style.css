@@ -542,3 +542,16 @@ body {
     letter-spacing: 0.035rem;
   }
 }
+
+
+/* ===== DARKCRY LINKS · ESCUCHA EN SPOTIFY Y REDES OFICIALES ===== */
+.dc-listen{margin:26px auto 6px;padding:18px 14px 6px;border-top:1px solid #c5a059;text-align:center;color:#f6efe6;font-family:'Marcellus',serif;background:transparent}
+.dc-listen__kicker{margin:0 0 12px;color:#c5a059;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;}
+.dc-listen__spotify{display:inline-block;padding:9px 20px;border:1px solid #c5a059;border-radius:2px;background:#a61c1c;color:#ffffff !important;font-size:.8rem;font-weight:700;text-decoration:none !important;text-transform:uppercase;letter-spacing:.12em;transition:opacity .18s ease,transform .18s ease}
+.dc-listen__spotify:hover{opacity:.85;transform:translateY(-1px)}
+.dc-listen__socials{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:14px 0 0;padding:0;list-style:none}
+.dc-listen__socials li{margin:0;padding:0;list-style:none}
+.dc-listen__socials a{color:#e8dcd0 !important;font-size:.74rem;text-decoration:none !important}
+.dc-listen__socials a:hover{color:#c5a059 !important;text-decoration:underline !important}
+.dc-listen__hub{margin:12px 0 0;font-size:.7rem}
+.dc-listen__hub a{color:#c5a059 !important;text-decoration:none !important}
